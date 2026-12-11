@@ -9,7 +9,7 @@ export default defineConfig({
   base: "/cctv/",
   plugins: [react(), babel({ presets: [reactCompilerPreset()] }), tailwindcss()],
   build: {
-    rollupOptions: {
+    rolldownOptions: {
       // The about page is a separate, standalone page.
       input: {
         main: resolve(import.meta.dirname, "index.html"),
